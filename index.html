@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Eid Game 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stars"></div>
+<div class="moon"></div>
+<div class="lantern lantern1"></div>
+
+<div class="container">
+
+  <!-- Welcome -->
+  <div id="welcome">
+    <h1>🌙 উত্তর দাও, সালামি নাও। 🎉</h1>
+    <input type="text" id="name" placeholder="Enter your name">
+    <button onclick="startGame()">Start</button>
+  </div>
+
+  <!-- Quiz -->
+  <div id="quiz" class="hidden">
+    <h2>Answer these questions 😄</h2>
+
+    <div class="question">
+      <p>1. How long have you known me?</p>
+      <div class="options">
+        <button onclick="selectAnswer(this, 'q1')">Less than 1 year</button>
+        <button onclick="selectAnswer(this, 'q1')">1 year</button>
+        <button onclick="selectAnswer(this, 'q1')">More than 2 years</button>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>2. Which game do I always challenge friends to play?</p>
+      <div class="options">
+        <button onclick="selectAnswer(this, 'q2')">FIFA</button>
+        <button onclick="selectAnswer(this, 'q2')">Valorant</button>
+        <button onclick="selectAnswer(this, 'q2')">PUBG</button>
+        <button onclick="selectAnswer(this, 'q2')">PES</button>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>3. How many pictures do you have with me?</p>
+      <div class="options">
+        <button onclick="selectAnswer(this, 'q3')">1–5</button>
+        <button onclick="selectAnswer(this, 'q3')">6–15</button>
+        <button onclick="selectAnswer(this, 'q3')">More than 15</button>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>4. What is my current office room number?</p>
+      <div class="options">
+        <button onclick="selectAnswer(this, 'q4')">5012B</button>
+        <button onclick="selectAnswer(this, 'q4')">4011A</button>
+        <button onclick="selectAnswer(this, 'q4')">6013A</button>
+        <button onclick="selectAnswer(this, 'q4')">6011A</button>
+      </div>
+    </div>
+
+    <div class="question">
+      <p>5. How many countries have I visited?</p>
+      <div class="options">
+        <button onclick="selectAnswer(this, 'q5')">1</button>
+        <button onclick="selectAnswer(this, 'q5')">2</button>
+        <button onclick="selectAnswer(this, 'q5')">3</button>
+        <button onclick="selectAnswer(this, 'q5')">0</button>
+      </div>
+    </div>
+
+    <h3>🎉 Write Eid wish for me</h3>
+    <textarea id="wish"></textarea>
+
+    <h3>📱 Enter your bKash number</h3>
+    <input type="number" id="bkash" placeholder="Enter bKash Number">
+
+    <button onclick="submitGame()">Submit</button>
+  </div>
+
+  <!-- Result -->
+  <div id="result" class="hidden">
+    <h2 id="scoreText"></h2>
+    <p id="message"></p>
+
+    <img id="myPhoto" src="" class="profile-pic">
+
+    <h3>💰 কতো টাকা সালামি চাও? 
+           - Nafiu Islam </h3>
+    <input type="number" id="salamiAmount" placeholder="Enter amount">
+
+    <button onclick="submitSalami()">Submit Salami</button>
+
+    <p id="thanksMsg"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
